@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create Axios API instance
 const API = axios.create({
-  baseURL: '/api'
+  baseURL: 'https://expense-tracker-76ge.onrender.com/api'
 });
 
 // Attach Authorization header with JWT token for every request
