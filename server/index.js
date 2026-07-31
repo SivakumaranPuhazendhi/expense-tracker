@@ -21,6 +21,9 @@ app.use(express.urlencoded({ extended: true }));
 // API Routes
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/transactions', require('./routes/transactionRoutes'));
+// Register Visitor Activity Logging API routes (/api/visitor and /api/visitor/report)
+app.use('/api/visitor', require('./routes/visitorRoutes'));
+
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
